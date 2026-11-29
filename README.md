@@ -21,6 +21,7 @@ Interactive cheat sheets you can scroll through, copy commands from and test you
 | HTML | https://rishieditz.github.io/VR-CHEAT-SHEETS/html/ |
 | Node.js | https://rishieditz.github.io/VR-CHEAT-SHEETS/node/ |
 | Java | https://rishieditz.github.io/VR-CHEAT-SHEETS/java/ |
+| C++ | https://rishieditz.github.io/VR-CHEAT-SHEETS/cpp/ |
 
 Each sheet has:
 
@@ -53,6 +54,7 @@ css/            the CSS cheat sheet (index.html, style.css, script.js, page1-5.p
 html/           the HTML cheat sheet (index.html, style.css, script.js, page1-5.png, cover.png)
 node/           the Node.js cheat sheet (index.html, style.css, script.js, page1-5.png, cover.png)
 java/           the Java cheat sheet (index.html, style.css, script.js, page1-5.png, cover.png)
+cpp/            the C++ cheat sheet (index.html, style.css, script.js, page1-5.png, cover.png)
 ```
 
 New sheets go in their own folder and get a card on the landing page.
