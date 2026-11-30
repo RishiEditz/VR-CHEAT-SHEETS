@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Excel Cheat Sheet by VR Developments</title>
+<meta name="description" content="Excel cheat sheet: 30 essential formulas and shortcuts on five pages, tap to copy, plus a 15-question quiz. By VR Developments.">
+<meta property="og:title" content="Excel Cheat Sheet by VR Developments">
+<meta property="og:description" content="30 essential formulas and shortcuts on five pages, plus a 15-question quiz.">
+<meta property="og:url" content="https://rishieditz.github.io/VR-CHEAT-SHEETS/excel/">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar"><div class="wrap">
+<div class="brand"><h1 class="site-title">Excel Cheat Sheet</h1><span class="by">by VR Developments</span></div>
+<button id="theme-toggle" class="btn ghost" type="button" aria-label="Switch between dark and light mode">Light mode</button>
+</div></header>
+<main class="wrap">
+<p class="intro">Five pages of the Excel formulas, shortcuts and tricks you use most, then a 15-question quiz. Tap any line to copy it.</p>
+<section class="page" id="page-1" aria-labelledby="h-1">
+<p class="kicker">Page 1 of 5</p>
+<h2 id="h-1">Basics and references</h2>
+<div class="grid">
+<button class="card" type="button" data-cmd="=SUM(A1:A10)"><code class="cmd">=SUM(A1:A10)</code><span class="desc">Adds every number in the range A1 to A10. Text and empty cells are ignored.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="=AVERAGE(B2:B20)"><code class="cmd">=AVERAGE(B2:B20)</code><span class="desc">The mean of the numbers in the range. Empty cells are skipped, but zeros count.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="=A1*B1"><code class="cmd">=A1*B1</code><span class="desc">Every formula starts with =. Use + - * / and brackets, just like a calculator.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="=$A$1"><code class="cmd">=$A$1</code><span class="desc">Dollar signs lock a reference when you copy the formula. Press F4 while editing to cycle the locks.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="=ROUND(3.14159, 2)"><code class="cmd">=ROUND(3.14159, 2)</code><span class="desc">Rounds to 2 decimals and gives 3.14. A negative number rounds to tens, hundreds and so on.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="=MAX(A1:A10)  =MIN(A1:A10)"><code class="cmd">=MAX(A1:A10)  =MIN(A1:A10)</code><span class="desc">The biggest and the smallest number in the range.</span><span class="tap">Tap to copy</span></button>
+</div>
+</section>
+<section class="page" id="page-2" aria-labelledby="h-2">
+<p class="kicker">Page 2 of 5</p>
+<h2 id="h-2">Logic and text</h2>
+<div class="grid">
+<button class="card" type="button" data-cmd="=IF(A1&gt;=50, &quot;Pass&quot;, &quot;Fail&quot;)"><code class="cmd">=IF(A1&gt;=50, &quot;Pass&quot;, &quot;Fail&quot;)</code><span class="desc">Tests a condition. Gives the first answer if it is true and the second if it is not.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="=AND(A1&gt;0, B1&gt;0)"><code class="cmd">=AND(A1&gt;0, B1&gt;0)</code><span class="desc">True only when every test is true. OR needs just one of them to be true.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="=IFERROR(A1/B1, 0)"><code class="cmd">=IFERROR(A1/B1, 0)</code><span class="desc">Shows 0 instead of an error such as #DIV/0!. Use any value or text you like.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="=A1&amp;&quot; &quot;&amp;B1"><code class="cmd">=A1&amp;&quot; &quot;&amp;B1</code><span class="desc">The &amp; joins text. Here: the first name, a space, then the last name.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="=TRIM(A1)"><code class="cmd">=TRIM(A1)</code><span class="desc">Removes extra spaces at the start, at the end and between words.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="=LEFT(A1, 3)  =LEN(A1)"><code class="cmd">=LEFT(A1, 3)  =LEN(A1)</code><span class="desc">LEFT takes the first 3 characters. LEN counts all the characters. RIGHT takes the last ones.</span><span class="tap">Tap to copy</span></button>
+</div>
+</section>
+<section class="page" id="page-3" aria-labelledby="h-3">
+<p class="kicker">Page 3 of 5</p>
+<h2 id="h-3">Lookups and counting</h2>
+<div class="grid">
+<button class="card" type="button" data-cmd="=XLOOKUP(E1, A:A, B:B)"><code class="cmd">=XLOOKUP(E1, A:A, B:B)</code><span class="desc">Finds E1 in column A and returns the match from column B. Needs Excel 2021 or 365.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="=VLOOKUP(E1, A:C, 2, FALSE)"><code class="cmd">=VLOOKUP(E1, A:C, 2, FALSE)</code><span class="desc">Looks in the first column of the table and returns column 2. FALSE means exact match.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="=INDEX(B:B, MATCH(E1, A:A, 0))"><code class="cmd">=INDEX(B:B, MATCH(E1, A:A, 0))</code><span class="desc">Works in every version. MATCH finds the row, and INDEX returns the value from it.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="=COUNTIF(A:A, &quot;Yes&quot;)"><code class="cmd">=COUNTIF(A:A, &quot;Yes&quot;)</code><span class="desc">Counts the cells in column A that say Yes.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="=SUMIF(A:A, &quot;Fruit&quot;, B:B)"><code class="cmd">=SUMIF(A:A, &quot;Fruit&quot;, B:B)</code><span class="desc">Adds the numbers in column B on the rows where column A says Fruit.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="=SUMIFS(C:C, A:A, &quot;North&quot;, B:B, &quot;Q1&quot;)"><code class="cmd">=SUMIFS(C:C, A:A, &quot;North&quot;, B:B, &quot;Q1&quot;)</code><span class="desc">Adds column C when every condition is true. The range to add comes first.</span><span class="tap">Tap to copy</span></button>
+</div>
+</section>
+<section class="page" id="page-4" aria-labelledby="h-4">
+<p class="kicker">Page 4 of 5</p>
+<h2 id="h-4">Dates and dynamic lists</h2>
+<div class="grid">
+<button class="card" type="button" data-cmd="=TODAY()"><code class="cmd">=TODAY()</code><span class="desc">Today&#x27;s date. It refreshes every time the file opens, and NOW() adds the time.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="=DATE(2026, 12, 25)"><code class="cmd">=DATE(2026, 12, 25)</code><span class="desc">Builds a real date from a year, a month and a day.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="=DATEDIF(A1, B1, &quot;Y&quot;)"><code class="cmd">=DATEDIF(A1, B1, &quot;Y&quot;)</code><span class="desc">Whole years between two dates. Use &quot;M&quot; for months and &quot;D&quot; for days.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="=TEXT(A1, &quot;dd-mmm-yyyy&quot;)"><code class="cmd">=TEXT(A1, &quot;dd-mmm-yyyy&quot;)</code><span class="desc">Shows a date or number in the format you choose, for example 25-Dec-2026.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="=UNIQUE(A2:A100)"><code class="cmd">=UNIQUE(A2:A100)</code><span class="desc">Lists each value once. The results spill into the cells below. Excel 2021 or 365.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="=FILTER(A2:C100, C2:C100&gt;50)"><code class="cmd">=FILTER(A2:C100, C2:C100&gt;50)</code><span class="desc">Returns only the rows that match the test. The results spill. Excel 2021 or 365.</span><span class="tap">Tap to copy</span></button>
+</div>
+</section>
+<section class="page" id="page-5" aria-labelledby="h-5">
+<p class="kicker">Page 5 of 5</p>
+<h2 id="h-5">Shortcuts and tools</h2>
+<div class="grid">
+<button class="card" type="button" data-cmd="Alt + ="><code class="cmd">Alt + =</code><span class="desc">AutoSum on Windows: writes a SUM formula for the numbers above or to the left.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="Ctrl + T"><code class="cmd">Ctrl + T</code><span class="desc">Turns your range into a table with filters, banded rows and formulas that fill down by themselves.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="Ctrl + Shift + L"><code class="cmd">Ctrl + Shift + L</code><span class="desc">Switches the filter arrows on the header row on or off.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="Ctrl + ;"><code class="cmd">Ctrl + ;</code><span class="desc">Types today&#x27;s date as a fixed value that never changes. Add Shift for the time.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="Ctrl + Arrow key"><code class="cmd">Ctrl + Arrow key</code><span class="desc">Jumps to the edge of the data. Hold Shift as well to select while you jump.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="Ctrl + D"><code class="cmd">Ctrl + D</code><span class="desc">Copies the top cell of your selection down through the rest. Ctrl + R fills to the right.</span><span class="tap">Tap to copy</span></button>
+</div>
+</section>
+<section class="quiz" id="quiz" aria-labelledby="h-quiz">
+<h2 id="h-quiz">Quick Quiz</h2>
+<div class="quiz-box" id="quiz-body" aria-live="polite"><p class="quiz-lead">Turn on JavaScript to take the quiz.</p></div>
+</section>
+<section class="downloads" aria-labelledby="h-dl">
+<h2 id="h-dl">Download the pages</h2>
+<p class="quiz-lead">Each page as a PNG, 1080 x 1350.</p>
+<ul class="dl-list">
+<li><a href="page1.png" download>page1.png</a></li>
+<li><a href="page2.png" download>page2.png</a></li>
+<li><a href="page3.png" download>page3.png</a></li>
+<li><a href="page4.png" download>page4.png</a></li>
+<li><a href="page5.png" download>page5.png</a></li>
+</ul>
+</section>
+</main>
+<footer class="wrap">Cheat Sheet of the Day · Episode 17 · Excel · by VR Developments</footer>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="script.js"></script>
+</body>
+</html>
