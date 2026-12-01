@@ -23,6 +23,7 @@ Interactive cheat sheets you can scroll through, copy commands from and test you
 | Java | https://rishieditz.github.io/VR-CHEAT-SHEETS/java/ |
 | C++ | https://rishieditz.github.io/VR-CHEAT-SHEETS/cpp/ |
 | Excel | https://rishieditz.github.io/VR-CHEAT-SHEETS/excel/ |
+| VS Code Shortcuts | https://rishieditz.github.io/VR-CHEAT-SHEETS/vscode/ |
 
 Each sheet has:
 
@@ -57,6 +58,7 @@ node/           the Node.js cheat sheet (index.html, style.css, script.js, page1
 java/           the Java cheat sheet (index.html, style.css, script.js, page1-5.png, cover.png)
 cpp/            the C++ cheat sheet (index.html, style.css, script.js, page1-5.png, cover.png)
 excel/          the Excel cheat sheet (index.html, style.css, script.js, page1-5.png, cover.png)
+vscode/         the VS Code shortcuts cheat sheet (index.html, style.css, script.js, page1-5.png, cover.png)
 ```
 
 New sheets go in their own folder and get a card on the landing page.
