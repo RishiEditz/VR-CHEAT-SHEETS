@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tailwind CSS Cheat Sheet by VR Developments</title>
+<meta name="description" content="Tailwind CSS cheat sheet: 30 essential classes on five pages, tap to copy, plus a 15-question quiz. By VR Developments.">
+<meta property="og:title" content="Tailwind CSS Cheat Sheet by VR Developments">
+<meta property="og:description" content="30 essential Tailwind classes on five pages, plus a 15-question quiz.">
+<meta property="og:url" content="https://rishieditz.github.io/VR-CHEAT-SHEETS/tailwind/">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar"><div class="wrap">
+<div class="brand"><h1 class="site-title">Tailwind CSS Cheat Sheet</h1><span class="by">by VR Developments</span></div>
+<button id="theme-toggle" class="btn ghost" type="button" aria-label="Switch between dark and light mode">Light mode</button>
+</div></header>
+<main class="wrap">
+<p class="intro">Five pages of the Tailwind CSS classes you use most, then a 15-question quiz. Tap any line to copy it.</p>
+<section class="page" id="page-1" aria-labelledby="h-1">
+<p class="kicker">Page 1 of 5</p>
+<h2 id="h-1">Layout and spacing</h2>
+<div class="grid">
+<button class="card" type="button" data-cmd="flex items-center justify-between"><code class="cmd">flex items-center justify-between</code><span class="desc">Lays children in a row, centres them vertically and pushes them to opposite ends. Perfect for a navbar.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="grid grid-cols-3 gap-4"><code class="cmd">grid grid-cols-3 gap-4</code><span class="desc">Makes three equal columns with a 1rem gap between every cell.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="mx-auto max-w-xl p-4"><code class="cmd">mx-auto max-w-xl p-4</code><span class="desc">Centres a box, stops it growing past a maximum width, and adds padding on all sides.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="space-y-4"><code class="cmd">space-y-4</code><span class="desc">Adds equal vertical space between every child. Use space-x-4 for a row.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="w-full h-screen"><code class="cmd">w-full h-screen</code><span class="desc">Full width of the parent and the full height of the screen.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="hidden md:block"><code class="cmd">hidden md:block</code><span class="desc">Hidden on phones and shown from the medium breakpoint upwards.</span><span class="tap">Tap to copy</span></button>
+</div>
+</section>
+<section class="page" id="page-2" aria-labelledby="h-2">
+<p class="kicker">Page 2 of 5</p>
+<h2 id="h-2">Text and colour</h2>
+<div class="grid">
+<button class="card" type="button" data-cmd="text-xl font-bold"><code class="cmd">text-xl font-bold</code><span class="desc">Bigger text and bold weight. Sizes go text-sm, text-base, text-lg, text-xl and up.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="bg-sky-500 text-white"><code class="cmd">bg-sky-500 text-white</code><span class="desc">Background and text colour. Shades run from 50 to 950, light to dark.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="bg-black/50"><code class="cmd">bg-black/50</code><span class="desc">A colour at 50 percent opacity. The slash works with any colour.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="text-center truncate"><code class="cmd">text-center truncate</code><span class="desc">Centres the text, and cuts long text off with an ellipsis on one line.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="leading-relaxed tracking-wide"><code class="cmd">leading-relaxed tracking-wide</code><span class="desc">Taller line height and wider letter spacing for easy reading.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="text-gray-600 dark:text-gray-300"><code class="cmd">text-gray-600 dark:text-gray-300</code><span class="desc">Uses one colour normally and another when dark mode is on.</span><span class="tap">Tap to copy</span></button>
+</div>
+</section>
+<section class="page" id="page-3" aria-labelledby="h-3">
+<p class="kicker">Page 3 of 5</p>
+<h2 id="h-3">Borders and effects</h2>
+<div class="grid">
+<button class="card" type="button" data-cmd="rounded-lg border border-gray-200"><code class="cmd">rounded-lg border border-gray-200</code><span class="desc">Rounded corners with a thin, light grey border.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="rounded-full"><code class="cmd">rounded-full</code><span class="desc">Fully round. On a square image it makes a perfect circle.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="shadow-lg"><code class="cmd">shadow-lg</code><span class="desc">A large drop shadow that lifts a card off the page.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="ring-2 ring-sky-500"><code class="cmd">ring-2 ring-sky-500</code><span class="desc">A two pixel ring around the element, popular for focus states.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="bg-white/30 backdrop-blur-md"><code class="cmd">bg-white/30 backdrop-blur-md</code><span class="desc">Frosted glass: a see-through background that blurs what is behind it.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="divide-y divide-gray-200"><code class="cmd">divide-y divide-gray-200</code><span class="desc">Draws a thin line between each child, with no extra markup.</span><span class="tap">Tap to copy</span></button>
+</div>
+</section>
+<section class="page" id="page-4" aria-labelledby="h-4">
+<p class="kicker">Page 4 of 5</p>
+<h2 id="h-4">States and responsive</h2>
+<div class="grid">
+<button class="card" type="button" data-cmd="hover:bg-sky-600"><code class="cmd">hover:bg-sky-600</code><span class="desc">Changes the background when the mouse is over the element.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="focus:ring-2 focus:ring-sky-400"><code class="cmd">focus:ring-2 focus:ring-sky-400</code><span class="desc">Shows a ring when the element has focus, such as a clicked input.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="flex flex-col md:flex-row"><code class="cmd">flex flex-col md:flex-row</code><span class="desc">Stacks on phones, then switches to a row from the md breakpoint.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="sm:text-lg lg:text-2xl"><code class="cmd">sm:text-lg lg:text-2xl</code><span class="desc">A different text size at each screen width. Mobile first: no prefix means every size.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="group-hover:opacity-100"><code class="cmd">group-hover:opacity-100</code><span class="desc">Reacts when the parent marked group is hovered.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="disabled:opacity-50"><code class="cmd">disabled:opacity-50</code><span class="desc">Dims a button while it is disabled.</span><span class="tap">Tap to copy</span></button>
+</div>
+</section>
+<section class="page" id="page-5" aria-labelledby="h-5">
+<p class="kicker">Page 5 of 5</p>
+<h2 id="h-5">Motion and tricks</h2>
+<div class="grid">
+<button class="card" type="button" data-cmd="transition duration-300 ease-in-out"><code class="cmd">transition duration-300 ease-in-out</code><span class="desc">Animates changes smoothly over 300 milliseconds.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="hover:scale-105"><code class="cmd">hover:scale-105</code><span class="desc">Grows the element by 5 percent when hovered.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="animate-spin"><code class="cmd">animate-spin</code><span class="desc">Spins the element forever. Ideal for a loading icon.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="animate-pulse"><code class="cmd">animate-pulse</code><span class="desc">A soft fading pulse, great for skeleton loading blocks.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="sticky top-0 z-50"><code class="cmd">sticky top-0 z-50</code><span class="desc">Sticks to the top while you scroll, and sits above other content.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="w-[137px] bg-[#1da1f2]"><code class="cmd">w-[137px] bg-[#1da1f2]</code><span class="desc">Square brackets accept any custom value, when no preset fits.</span><span class="tap">Tap to copy</span></button>
+</div>
+</section>
+<section class="quiz" id="quiz" aria-labelledby="h-quiz">
+<h2 id="h-quiz">Quick Quiz</h2>
+<div class="quiz-box" id="quiz-body" aria-live="polite"><p class="quiz-lead">Turn on JavaScript to take the quiz.</p></div>
+</section>
+<section class="downloads" aria-labelledby="h-dl">
+<h2 id="h-dl">Download the pages</h2>
+<p class="quiz-lead">Each page as a PNG, 1080 x 1350.</p>
+<ul class="dl-list">
+<li><a href="page1.png" download>page1.png</a></li>
+<li><a href="page2.png" download>page2.png</a></li>
+<li><a href="page3.png" download>page3.png</a></li>
+<li><a href="page4.png" download>page4.png</a></li>
+<li><a href="page5.png" download>page5.png</a></li>
+</ul>
+</section>
+</main>
+<footer class="wrap">Cheat Sheet of the Day · Episode 19 · Tailwind CSS · by VR Developments</footer>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="script.js"></script>
+</body>
+</html>
