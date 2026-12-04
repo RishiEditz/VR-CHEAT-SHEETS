@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Next.js Cheat Sheet by VR Developments</title>
+<meta name="description" content="Next.js cheat sheet: 30 essential commands and files on five pages, tap to copy, plus a 15-question quiz. By VR Developments.">
+<meta property="og:title" content="Next.js Cheat Sheet by VR Developments">
+<meta property="og:description" content="30 essential Next.js commands and files on five pages, plus a 15-question quiz.">
+<meta property="og:url" content="https://rishieditz.github.io/VR-CHEAT-SHEETS/nextjs/">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar"><div class="wrap">
+<div class="brand"><h1 class="site-title">Next.js Cheat Sheet</h1><span class="by">by VR Developments</span></div>
+<button id="theme-toggle" class="btn ghost" type="button" aria-label="Switch between dark and light mode">Light mode</button>
+</div></header>
+<main class="wrap">
+<p class="intro">Five pages of the Next.js commands and files you use most, then a 15-question quiz. Tap any line to copy it.</p>
+<section class="page" id="page-1" aria-labelledby="h-1">
+<p class="kicker">Page 1 of 5</p>
+<h2 id="h-1">Setup and routing</h2>
+<div class="grid">
+<button class="card" type="button" data-cmd="npx create-next-app@latest"><code class="cmd">npx create-next-app@latest</code><span class="desc">Creates a new Next.js project and asks a few quick setup questions.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="npm run dev"><code class="cmd">npm run dev</code><span class="desc">Starts the dev server with live reload at localhost:3000.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="app/page.tsx"><code class="cmd">app/page.tsx</code><span class="desc">The home page. Export a React component as the default export.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="app/blog/page.tsx"><code class="cmd">app/blog/page.tsx</code><span class="desc">A folder makes a route. This file serves the address /blog.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="app/blog/[slug]/page.tsx"><code class="cmd">app/blog/[slug]/page.tsx</code><span class="desc">A dynamic route. Square brackets catch part of the address, like a post name.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="app/layout.tsx"><code class="cmd">app/layout.tsx</code><span class="desc">Shared frame for every page: html, body, fonts and navigation. Renders children.</span><span class="tap">Tap to copy</span></button>
+</div>
+</section>
+<section class="page" id="page-2" aria-labelledby="h-2">
+<p class="kicker">Page 2 of 5</p>
+<h2 id="h-2">Links and special files</h2>
+<div class="grid">
+<button class="card" type="button" data-cmd="&lt;Link href=&quot;/about&quot;&gt;About&lt;/Link&gt;"><code class="cmd">&lt;Link href=&quot;/about&quot;&gt;About&lt;/Link&gt;</code><span class="desc">Import it from next/link. Moves between pages fast, with no full reload.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="useRouter().push(&#x27;/home&#x27;)"><code class="cmd">useRouter().push(&#x27;/home&#x27;)</code><span class="desc">Navigates from code. Import it from next/navigation, inside a Client Component.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="redirect(&#x27;/login&#x27;)"><code class="cmd">redirect(&#x27;/login&#x27;)</code><span class="desc">Sends the visitor to another route from a Server Component or action.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="loading.tsx"><code class="cmd">loading.tsx</code><span class="desc">Put it next to page.tsx. It shows instantly while the page loads.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="error.tsx"><code class="cmd">error.tsx</code><span class="desc">Catches errors in that route and shows a fallback. It must be a Client Component.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="not-found.tsx"><code class="cmd">not-found.tsx</code><span class="desc">Shown when you call notFound() or when a route does not exist.</span><span class="tap">Tap to copy</span></button>
+</div>
+</section>
+<section class="page" id="page-3" aria-labelledby="h-3">
+<p class="kicker">Page 3 of 5</p>
+<h2 id="h-3">Components and rendering</h2>
+<div class="grid">
+<button class="card" type="button" data-cmd="&#x27;use client&#x27;"><code class="cmd">&#x27;use client&#x27;</code><span class="desc">First line of a file. Makes it a Client Component, so it can use state and clicks.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="async function Page() {}"><code class="cmd">async function Page() {}</code><span class="desc">A Server Component can be async, so you can await data right inside it.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="&lt;Image src={pic} alt=&quot;Cat&quot; /&gt;"><code class="cmd">&lt;Image src={pic} alt=&quot;Cat&quot; /&gt;</code><span class="desc">Import Image from next/image. It resizes and lazy loads for you.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="Inter({ subsets: [&#x27;latin&#x27;] })"><code class="cmd">Inter({ subsets: [&#x27;latin&#x27;] })</code><span class="desc">From next/font/google. Loads a font at build time, with no layout jump.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="dynamic(() =&gt; import(&#x27;./Chart&#x27;))"><code class="cmd">dynamic(() =&gt; import(&#x27;./Chart&#x27;))</code><span class="desc">Loads a heavy component only when it is needed.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="&lt;Suspense fallback={&lt;Spinner /&gt;}&gt;"><code class="cmd">&lt;Suspense fallback={&lt;Spinner /&gt;}&gt;</code><span class="desc">Shows the fallback while a child waits for its data.</span><span class="tap">Tap to copy</span></button>
+</div>
+</section>
+<section class="page" id="page-4" aria-labelledby="h-4">
+<p class="kicker">Page 4 of 5</p>
+<h2 id="h-4">Data and caching</h2>
+<div class="grid">
+<button class="card" type="button" data-cmd="const res = await fetch(url)"><code class="cmd">const res = await fetch(url)</code><span class="desc">Fetch right inside a Server Component. No useEffect needed.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="fetch(url, { cache: &#x27;no-store&#x27; })"><code class="cmd">fetch(url, { cache: &#x27;no-store&#x27; })</code><span class="desc">Always gets fresh data on every request.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="fetch(url, { next: { revalidate: 60 } })"><code class="cmd">fetch(url, { next: { revalidate: 60 } })</code><span class="desc">Keeps the result, and refreshes it at most once every 60 seconds.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="revalidatePath(&#x27;/blog&#x27;)"><code class="cmd">revalidatePath(&#x27;/blog&#x27;)</code><span class="desc">Clears the saved data for one route after you change something.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="&#x27;use server&#x27;"><code class="cmd">&#x27;use server&#x27;</code><span class="desc">Marks a Server Action: a function that a form can call directly.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="generateStaticParams()"><code class="cmd">generateStaticParams()</code><span class="desc">Lists which dynamic pages to build ahead of time.</span><span class="tap">Tap to copy</span></button>
+</div>
+</section>
+<section class="page" id="page-5" aria-labelledby="h-5">
+<p class="kicker">Page 5 of 5</p>
+<h2 id="h-5">API, config and deploy</h2>
+<div class="grid">
+<button class="card" type="button" data-cmd="app/api/hello/route.ts"><code class="cmd">app/api/hello/route.ts</code><span class="desc">A route handler file. It makes an API endpoint at /api/hello.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="export async function GET() {}"><code class="cmd">export async function GET() {}</code><span class="desc">Name the function after the HTTP method it handles: GET, POST and so on.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="NextResponse.json({ ok: true })"><code class="cmd">NextResponse.json({ ok: true })</code><span class="desc">Returns a JSON response from a route handler.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="export const metadata = { title: &#x27;Home&#x27; }"><code class="cmd">export const metadata = { title: &#x27;Home&#x27; }</code><span class="desc">Sets the page title and description for search engines and sharing.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="NEXT_PUBLIC_API_URL"><code class="cmd">NEXT_PUBLIC_API_URL</code><span class="desc">Variables with this prefix reach the browser. All others stay on the server.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="npm run build &amp;&amp; npm start"><code class="cmd">npm run build &amp;&amp; npm start</code><span class="desc">Makes the production build, then runs it.</span><span class="tap">Tap to copy</span></button>
+</div>
+</section>
+<section class="quiz" id="quiz" aria-labelledby="h-quiz">
+<h2 id="h-quiz">Quick Quiz</h2>
+<div class="quiz-box" id="quiz-body" aria-live="polite"><p class="quiz-lead">Turn on JavaScript to take the quiz.</p></div>
+</section>
+<section class="downloads" aria-labelledby="h-dl">
+<h2 id="h-dl">Download the pages</h2>
+<p class="quiz-lead">Each page as a PNG, 1080 x 1350.</p>
+<ul class="dl-list">
+<li><a href="page1.png" download>page1.png</a></li>
+<li><a href="page2.png" download>page2.png</a></li>
+<li><a href="page3.png" download>page3.png</a></li>
+<li><a href="page4.png" download>page4.png</a></li>
+<li><a href="page5.png" download>page5.png</a></li>
+</ul>
+</section>
+</main>
+<footer class="wrap">Cheat Sheet of the Day · Episode 20 · Next.js · by VR Developments</footer>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="script.js"></script>
+</body>
+</html>

@@ -25,6 +25,7 @@ Interactive cheat sheets you can scroll through, copy commands from and test you
 | Excel | https://rishieditz.github.io/VR-CHEAT-SHEETS/excel/ |
 | VS Code Shortcuts | https://rishieditz.github.io/VR-CHEAT-SHEETS/vscode/ |
 | Tailwind CSS | https://rishieditz.github.io/VR-CHEAT-SHEETS/tailwind/ |
+| Next.js | https://rishieditz.github.io/VR-CHEAT-SHEETS/nextjs/ |
 
 Each sheet has:
 
@@ -61,6 +62,7 @@ cpp/            the C++ cheat sheet (index.html, style.css, script.js, page1-5.p
 excel/          the Excel cheat sheet (index.html, style.css, script.js, page1-5.png, cover.png)
 vscode/         the VS Code shortcuts cheat sheet (index.html, style.css, script.js, page1-5.png, cover.png)
 tailwind/       the Tailwind CSS cheat sheet (index.html, style.css, script.js, page1-5.png, cover.png)
+nextjs/       the Next.js cheat sheet (index.html, style.css, script.js, page1-5.png, cover.png)
 ```
 
 New sheets go in their own folder and get a card on the landing page.
