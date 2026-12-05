@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rust Cheat Sheet by VR Developments</title>
+<meta name="description" content="Rust cheat sheet: 30 essential commands and files on five pages, tap to copy, plus a 15-question quiz. By VR Developments.">
+<meta property="og:title" content="Rust Cheat Sheet by VR Developments">
+<meta property="og:description" content="30 essential Rust commands and files on five pages, plus a 15-question quiz.">
+<meta property="og:url" content="https://rishieditz.github.io/VR-CHEAT-SHEETS/rust/">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar"><div class="wrap">
+<div class="brand"><h1 class="site-title">Rust Cheat Sheet</h1><span class="by">by VR Developments</span></div>
+<button id="theme-toggle" class="btn ghost" type="button" aria-label="Switch between dark and light mode">Light mode</button>
+</div></header>
+<main class="wrap">
+<p class="intro">Five pages of the Rust commands and files you use most, then a 15-question quiz. Tap any line to copy it.</p>
+<section class="page" id="page-1" aria-labelledby="h-1">
+<p class="kicker">Page 1 of 5</p>
+<h2 id="h-1">Cargo and basics</h2>
+<div class="grid">
+<button class="card" type="button" data-cmd="cargo new hello"><code class="cmd">cargo new hello</code><span class="desc">Creates a project folder with Cargo.toml and src/main.rs.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="cargo run"><code class="cmd">cargo run</code><span class="desc">Builds the project and runs it in one step.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="cargo build --release"><code class="cmd">cargo build --release</code><span class="desc">Makes a fast, optimized build in target/release.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="cargo add serde"><code class="cmd">cargo add serde</code><span class="desc">Adds a crate to your Cargo.toml file.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="fn main() { }"><code class="cmd">fn main() { }</code><span class="desc">The entry point. Every Rust program starts here.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="println!(&quot;Hi {}&quot;, name);"><code class="cmd">println!(&quot;Hi {}&quot;, name);</code><span class="desc">Prints text. The bang means it is a macro, not a function.</span><span class="tap">Tap to copy</span></button>
+</div>
+</section>
+<section class="page" id="page-2" aria-labelledby="h-2">
+<p class="kicker">Page 2 of 5</p>
+<h2 id="h-2">Variables and types</h2>
+<div class="grid">
+<button class="card" type="button" data-cmd="let x = 5;"><code class="cmd">let x = 5;</code><span class="desc">Variables are immutable by default. You cannot change x later.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="let mut n = 0;"><code class="cmd">let mut n = 0;</code><span class="desc">The mut keyword lets you change the value later.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="const MAX: u32 = 100;"><code class="cmd">const MAX: u32 = 100;</code><span class="desc">A constant always needs a type and never changes.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="let s = String::from(&quot;hi&quot;);"><code class="cmd">let s = String::from(&quot;hi&quot;);</code><span class="desc">An owned, growable string. A &amp;str is a borrowed view of text.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="let t = (1, &quot;a&quot;, true);"><code class="cmd">let t = (1, &quot;a&quot;, true);</code><span class="desc">A tuple groups different types. Read parts with t.0 and t.1.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="let mut v = vec![1, 2, 3];"><code class="cmd">let mut v = vec![1, 2, 3];</code><span class="desc">A growable list. Add an item with v.push(4).</span><span class="tap">Tap to copy</span></button>
+</div>
+</section>
+<section class="page" id="page-3" aria-labelledby="h-3">
+<p class="kicker">Page 3 of 5</p>
+<h2 id="h-3">Ownership and borrowing</h2>
+<div class="grid">
+<button class="card" type="button" data-cmd="let b = a;"><code class="cmd">let b = a;</code><span class="desc">Moves a String to b. After the move, a can no longer be used.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="let b = a.clone();"><code class="cmd">let b = a.clone();</code><span class="desc">Makes a full copy, so both a and b stay valid.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="&amp;s"><code class="cmd">&amp;s</code><span class="desc">A shared borrow. Read the value without taking ownership.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="&amp;mut s"><code class="cmd">&amp;mut s</code><span class="desc">A mutable borrow. You can change the value, but only one at a time.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="fn len(s: &amp;String) -&gt; usize"><code class="cmd">fn len(s: &amp;String) -&gt; usize</code><span class="desc">Takes a borrow, so the caller keeps the value.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="fn pick&lt;&#x27;a&gt;(x: &amp;&#x27;a str) -&gt; &amp;&#x27;a str"><code class="cmd">fn pick&lt;&#x27;a&gt;(x: &amp;&#x27;a str) -&gt; &amp;&#x27;a str</code><span class="desc">A lifetime name tells the compiler how long a reference lives.</span><span class="tap">Tap to copy</span></button>
+</div>
+</section>
+<section class="page" id="page-4" aria-labelledby="h-4">
+<p class="kicker">Page 4 of 5</p>
+<h2 id="h-4">Structs, enums and match</h2>
+<div class="grid">
+<button class="card" type="button" data-cmd="struct User { name: String, age: u32 }"><code class="cmd">struct User { name: String, age: u32 }</code><span class="desc">Groups named fields into one type.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="impl User { fn new() -&gt; Self { } }"><code class="cmd">impl User { fn new() -&gt; Self { } }</code><span class="desc">Adds methods and constructors to a type.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="enum Dir { Up, Down }"><code class="cmd">enum Dir { Up, Down }</code><span class="desc">A type that is exactly one of several variants.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="match n { 1 =&gt; &quot;one&quot;, _ =&gt; &quot;other&quot; }"><code class="cmd">match n { 1 =&gt; &quot;one&quot;, _ =&gt; &quot;other&quot; }</code><span class="desc">Checks every case. The underscore catches the rest.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="if let Some(v) = opt { }"><code class="cmd">if let Some(v) = opt { }</code><span class="desc">Runs only when the Option holds a value.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="Option&lt;T&gt; and Result&lt;T, E&gt;"><code class="cmd">Option&lt;T&gt; and Result&lt;T, E&gt;</code><span class="desc">Option is Some or None. Result is Ok or Err.</span><span class="tap">Tap to copy</span></button>
+</div>
+</section>
+<section class="page" id="page-5" aria-labelledby="h-5">
+<p class="kicker">Page 5 of 5</p>
+<h2 id="h-5">Errors, traits and tests</h2>
+<div class="grid">
+<button class="card" type="button" data-cmd="let n = s.parse::&lt;i32&gt;()?;"><code class="cmd">let n = s.parse::&lt;i32&gt;()?;</code><span class="desc">The question mark passes an error up to the caller.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="x.unwrap()"><code class="cmd">x.unwrap()</code><span class="desc">Gets the value, or crashes on None or Err. Use it sparingly.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="trait Speak { fn say(&amp;self); }"><code class="cmd">trait Speak { fn say(&amp;self); }</code><span class="desc">Defines shared behavior that types can implement.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="#[derive(Debug, Clone)]"><code class="cmd">#[derive(Debug, Clone)]</code><span class="desc">Adds common traits to a type for you.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="for x in v.iter() { }"><code class="cmd">for x in v.iter() { }</code><span class="desc">Loops over a list by borrowing each item.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="cargo test"><code class="cmd">cargo test</code><span class="desc">Runs every function marked with #[test].</span><span class="tap">Tap to copy</span></button>
+</div>
+</section>
+<section class="quiz" id="quiz" aria-labelledby="h-quiz">
+<h2 id="h-quiz">Quick Quiz</h2>
+<div class="quiz-box" id="quiz-body" aria-live="polite"><p class="quiz-lead">Turn on JavaScript to take the quiz.</p></div>
+</section>
+<section class="downloads" aria-labelledby="h-dl">
+<h2 id="h-dl">Download the pages</h2>
+<p class="quiz-lead">Each page as a PNG, 1080 x 1350.</p>
+<ul class="dl-list">
+<li><a href="page1.png" download>page1.png</a></li>
+<li><a href="page2.png" download>page2.png</a></li>
+<li><a href="page3.png" download>page3.png</a></li>
+<li><a href="page4.png" download>page4.png</a></li>
+<li><a href="page5.png" download>page5.png</a></li>
+</ul>
+</section>
+</main>
+<footer class="wrap">Cheat Sheet of the Day · Episode 21 · Rust · by VR Developments</footer>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="script.js"></script>
+</body>
+</html>
