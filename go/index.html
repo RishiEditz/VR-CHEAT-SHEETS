@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Go Cheat Sheet by VR Developments</title>
+<meta name="description" content="Go cheat sheet: 30 essential commands and files on five pages, tap to copy, plus a 15-question quiz. By VR Developments.">
+<meta property="og:title" content="Go Cheat Sheet by VR Developments">
+<meta property="og:description" content="30 essential Go commands and files on five pages, plus a 15-question quiz.">
+<meta property="og:url" content="https://rishieditz.github.io/VR-CHEAT-SHEETS/go/">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar"><div class="wrap">
+<div class="brand"><h1 class="site-title">Go Cheat Sheet</h1><span class="by">by VR Developments</span></div>
+<button id="theme-toggle" class="btn ghost" type="button" aria-label="Switch between dark and light mode">Light mode</button>
+</div></header>
+<main class="wrap">
+<p class="intro">Five pages of the Go commands and files you use most, then a 15-question quiz. Tap any line to copy it.</p>
+<section class="page" id="page-1" aria-labelledby="h-1">
+<p class="kicker">Page 1 of 5</p>
+<h2 id="h-1">Tooling and basics</h2>
+<div class="grid">
+<button class="card" type="button" data-cmd="go mod init hello"><code class="cmd">go mod init hello</code><span class="desc">Starts a new module and creates the go.mod file.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="go run ."><code class="cmd">go run .</code><span class="desc">Compiles and runs your program in one step.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="go build"><code class="cmd">go build</code><span class="desc">Makes a single fast executable file.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="go get github.com/google/uuid"><code class="cmd">go get github.com/google/uuid</code><span class="desc">Adds a package to your go.mod file.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="func main() { }"><code class="cmd">func main() { }</code><span class="desc">The entry point. It lives in package main.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="fmt.Println(&quot;Hi&quot;, name)"><code class="cmd">fmt.Println(&quot;Hi&quot;, name)</code><span class="desc">Prints values with a space between them and a new line.</span><span class="tap">Tap to copy</span></button>
+</div>
+</section>
+<section class="page" id="page-2" aria-labelledby="h-2">
+<p class="kicker">Page 2 of 5</p>
+<h2 id="h-2">Variables and types</h2>
+<div class="grid">
+<button class="card" type="button" data-cmd="x := 5"><code class="cmd">x := 5</code><span class="desc">Declares and assigns in one go. The type is inferred. Only inside functions.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="var n int = 0"><code class="cmd">var n int = 0</code><span class="desc">A typed variable. Works at package level too.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="const Max = 100"><code class="cmd">const Max = 100</code><span class="desc">A value that never changes.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="s := &quot;hi&quot;"><code class="cmd">s := &quot;hi&quot;</code><span class="desc">A string. Strings cannot be changed once made.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="nums := []int{1, 2, 3}"><code class="cmd">nums := []int{1, 2, 3}</code><span class="desc">A slice, a growable list. Add an item with append.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="m := map[string]int{&quot;a&quot;: 1}"><code class="cmd">m := map[string]int{&quot;a&quot;: 1}</code><span class="desc">A map from keys to values. Read it with m[&quot;a&quot;].</span><span class="tap">Tap to copy</span></button>
+</div>
+</section>
+<section class="page" id="page-3" aria-labelledby="h-3">
+<p class="kicker">Page 3 of 5</p>
+<h2 id="h-3">Functions and loops</h2>
+<div class="grid">
+<button class="card" type="button" data-cmd="func add(a, b int) int { }"><code class="cmd">func add(a, b int) int { }</code><span class="desc">Takes two ints and returns an int.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="func div(a, b int) (int, error)"><code class="cmd">func div(a, b int) (int, error)</code><span class="desc">Go functions can return more than one value.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="for i := 0; i &lt; 3; i++ { }"><code class="cmd">for i := 0; i &lt; 3; i++ { }</code><span class="desc">The classic counting loop.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="for _, v := range nums { }"><code class="cmd">for _, v := range nums { }</code><span class="desc">Loops over a slice. The underscore skips the index.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="for { }"><code class="cmd">for { }</code><span class="desc">A loop with no condition runs forever. for is Go&#x27;s only loop.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="switch day { case 1: }"><code class="cmd">switch day { case 1: }</code><span class="desc">Picks one case. It does not fall through to the next.</span><span class="tap">Tap to copy</span></button>
+</div>
+</section>
+<section class="page" id="page-4" aria-labelledby="h-4">
+<p class="kicker">Page 4 of 5</p>
+<h2 id="h-4">Structs and interfaces</h2>
+<div class="grid">
+<button class="card" type="button" data-cmd="type User struct { Name string }"><code class="cmd">type User struct { Name string }</code><span class="desc">Groups named fields into one type.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="func (u User) Hi() string { }"><code class="cmd">func (u User) Hi() string { }</code><span class="desc">Adds a method to a type.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="func (u *User) Birthday() { }"><code class="cmd">func (u *User) Birthday() { }</code><span class="desc">A pointer receiver can change the original struct.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="type Speaker interface { Speak() }"><code class="cmd">type Speaker interface { Speak() }</code><span class="desc">Lists methods. Any type with them fits, no keyword needed.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="p := &amp;u"><code class="cmd">p := &amp;u</code><span class="desc">Takes a pointer to u. Use *p to read the value.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="defer f.Close()"><code class="cmd">defer f.Close()</code><span class="desc">Runs this call when the surrounding function returns.</span><span class="tap">Tap to copy</span></button>
+</div>
+</section>
+<section class="page" id="page-5" aria-labelledby="h-5">
+<p class="kicker">Page 5 of 5</p>
+<h2 id="h-5">Concurrency and tests</h2>
+<div class="grid">
+<button class="card" type="button" data-cmd="go work()"><code class="cmd">go work()</code><span class="desc">Runs work() in a goroutine, a light thread.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="ch := make(chan int)"><code class="cmd">ch := make(chan int)</code><span class="desc">Creates a channel that carries ints.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="ch &lt;- 1  and  v := &lt;-ch"><code class="cmd">ch &lt;- 1  and  v := &lt;-ch</code><span class="desc">Send a value into a channel, then receive it.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="var wg sync.WaitGroup"><code class="cmd">var wg sync.WaitGroup</code><span class="desc">Lets you wait until a group of goroutines is done.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="if err != nil { return err }"><code class="cmd">if err != nil { return err }</code><span class="desc">The classic Go error check after a call.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="go test ./..."><code class="cmd">go test ./...</code><span class="desc">Runs every Test function in every package.</span><span class="tap">Tap to copy</span></button>
+</div>
+</section>
+<section class="quiz" id="quiz" aria-labelledby="h-quiz">
+<h2 id="h-quiz">Quick Quiz</h2>
+<div class="quiz-box" id="quiz-body" aria-live="polite"><p class="quiz-lead">Turn on JavaScript to take the quiz.</p></div>
+</section>
+<section class="downloads" aria-labelledby="h-dl">
+<h2 id="h-dl">Download the pages</h2>
+<p class="quiz-lead">Each page as a PNG, 1080 x 1350.</p>
+<ul class="dl-list">
+<li><a href="page1.png" download>page1.png</a></li>
+<li><a href="page2.png" download>page2.png</a></li>
+<li><a href="page3.png" download>page3.png</a></li>
+<li><a href="page4.png" download>page4.png</a></li>
+<li><a href="page5.png" download>page5.png</a></li>
+</ul>
+</section>
+</main>
+<footer class="wrap">Cheat Sheet of the Day · Episode 22 · Go · by VR Developments</footer>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="script.js"></script>
+</body>
+</html>

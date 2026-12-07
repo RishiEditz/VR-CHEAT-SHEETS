@@ -27,6 +27,7 @@ Interactive cheat sheets you can scroll through, copy commands from and test you
 | Tailwind CSS | https://rishieditz.github.io/VR-CHEAT-SHEETS/tailwind/ |
 | Next.js | https://rishieditz.github.io/VR-CHEAT-SHEETS/nextjs/ |
 | Rust | https://rishieditz.github.io/VR-CHEAT-SHEETS/rust/ |
+| Go | https://rishieditz.github.io/VR-CHEAT-SHEETS/go/ |
 
 Each sheet has:
 
@@ -65,6 +66,7 @@ vscode/         the VS Code shortcuts cheat sheet (index.html, style.css, script
 tailwind/       the Tailwind CSS cheat sheet (index.html, style.css, script.js, page1-5.png, cover.png)
 nextjs/       the Next.js cheat sheet (index.html, style.css, script.js, page1-5.png, cover.png)
 rust/         the Rust cheat sheet (index.html, style.css, script.js, page1-5.png, cover.png)
+go/           the Go cheat sheet (index.html, style.css, script.js, page1-5.png, cover.png)
 ```
 
 New sheets go in their own folder and get a card on the landing page.
