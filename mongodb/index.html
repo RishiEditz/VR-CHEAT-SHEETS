@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MongoDB Cheat Sheet by VR Developments</title>
+<meta name="description" content="MongoDB cheat sheet: 30 essential commands and files on five pages, tap to copy, plus a 15-question quiz. By VR Developments.">
+<meta property="og:title" content="MongoDB Cheat Sheet by VR Developments">
+<meta property="og:description" content="30 essential MongoDB commands and files on five pages, plus a 15-question quiz.">
+<meta property="og:url" content="https://rishieditz.github.io/VR-CHEAT-SHEETS/mongodb/">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar"><div class="wrap">
+<div class="brand"><h1 class="site-title">MongoDB Cheat Sheet</h1><span class="by">by VR Developments</span></div>
+<button id="theme-toggle" class="btn ghost" type="button" aria-label="Switch between dark and light mode">Light mode</button>
+</div></header>
+<main class="wrap">
+<p class="intro">Five pages of the MongoDB commands and files you use most, then a 15-question quiz. Tap any line to copy it.</p>
+<section class="page" id="page-1" aria-labelledby="h-1">
+<p class="kicker">Page 1 of 5</p>
+<h2 id="h-1">Connect and databases</h2>
+<div class="grid">
+<button class="card" type="button" data-cmd="mongosh &quot;mongodb://localhost:27017&quot;"><code class="cmd">mongosh &quot;mongodb://localhost:27017&quot;</code><span class="desc">Opens the MongoDB shell and connects to a server.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="show dbs"><code class="cmd">show dbs</code><span class="desc">Lists the databases that hold data.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="use shop"><code class="cmd">use shop</code><span class="desc">Switches to the shop database. It is created on the first write.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="show collections"><code class="cmd">show collections</code><span class="desc">Lists the collections in the current database.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="db.createCollection(&quot;users&quot;)"><code class="cmd">db.createCollection(&quot;users&quot;)</code><span class="desc">Creates an empty collection on purpose.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="db.dropDatabase()"><code class="cmd">db.dropDatabase()</code><span class="desc">Deletes the current database and everything in it.</span><span class="tap">Tap to copy</span></button>
+</div>
+</section>
+<section class="page" id="page-2" aria-labelledby="h-2">
+<p class="kicker">Page 2 of 5</p>
+<h2 id="h-2">Insert and read</h2>
+<div class="grid">
+<button class="card" type="button" data-cmd="db.users.insertOne({ name: &quot;Ada&quot;, age: 36 })"><code class="cmd">db.users.insertOne({ name: &quot;Ada&quot;, age: 36 })</code><span class="desc">Adds one document. MongoDB adds an _id for you.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="db.users.insertMany([{ name: &quot;Lin&quot; }, { name: &quot;Sam&quot; }])"><code class="cmd">db.users.insertMany([{ name: &quot;Lin&quot; }, { name: &quot;Sam&quot; }])</code><span class="desc">Adds several documents in one call.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="db.users.find()"><code class="cmd">db.users.find()</code><span class="desc">Returns documents from the collection. mongosh shows 20 at a time.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="db.users.findOne({ name: &quot;Ada&quot; })"><code class="cmd">db.users.findOne({ name: &quot;Ada&quot; })</code><span class="desc">Returns the first matching document, not a cursor.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="db.users.find({ age: { $gt: 30 } })"><code class="cmd">db.users.find({ age: { $gt: 30 } })</code><span class="desc">Finds documents where age is greater than 30.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="db.users.countDocuments({})"><code class="cmd">db.users.countDocuments({})</code><span class="desc">Counts the documents that match the filter.</span><span class="tap">Tap to copy</span></button>
+</div>
+</section>
+<section class="page" id="page-3" aria-labelledby="h-3">
+<p class="kicker">Page 3 of 5</p>
+<h2 id="h-3">Update and delete</h2>
+<div class="grid">
+<button class="card" type="button" data-cmd="db.users.updateOne({ name: &quot;Ada&quot; }, { $set: { age: 37 } })"><code class="cmd">db.users.updateOne({ name: &quot;Ada&quot; }, { $set: { age: 37 } })</code><span class="desc">Changes the first match. $set changes only the fields you name.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="db.users.updateMany({ age: { $lt: 18 } }, { $set: { minor: true } })"><code class="cmd">db.users.updateMany({ age: { $lt: 18 } }, { $set: { minor: true } })</code><span class="desc">Changes every document that matches.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="db.users.updateOne({ name: &quot;Ada&quot; }, { $inc: { age: 1 } })"><code class="cmd">db.users.updateOne({ name: &quot;Ada&quot; }, { $inc: { age: 1 } })</code><span class="desc">Adds 1 to a number field.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="db.users.replaceOne({ name: &quot;Sam&quot; }, { name: &quot;Sam&quot;, age: 20 })"><code class="cmd">db.users.replaceOne({ name: &quot;Sam&quot; }, { name: &quot;Sam&quot;, age: 20 })</code><span class="desc">Replaces the whole document, except its _id.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="db.users.deleteOne({ name: &quot;Lin&quot; })"><code class="cmd">db.users.deleteOne({ name: &quot;Lin&quot; })</code><span class="desc">Deletes only the first document that matches.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="db.users.deleteMany({ minor: true })"><code class="cmd">db.users.deleteMany({ minor: true })</code><span class="desc">Deletes every document that matches.</span><span class="tap">Tap to copy</span></button>
+</div>
+</section>
+<section class="page" id="page-4" aria-labelledby="h-4">
+<p class="kicker">Page 4 of 5</p>
+<h2 id="h-4">Filters and sorting</h2>
+<div class="grid">
+<button class="card" type="button" data-cmd="db.users.find({ age: { $in: [20, 30] } })"><code class="cmd">db.users.find({ age: { $in: [20, 30] } })</code><span class="desc">Matches any value in the list.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="db.users.find({ $or: [{ age: 20 }, { name: &quot;Ada&quot; }] })"><code class="cmd">db.users.find({ $or: [{ age: 20 }, { name: &quot;Ada&quot; }] })</code><span class="desc">Matches either condition.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="db.users.find().sort({ age: -1 })"><code class="cmd">db.users.find().sort({ age: -1 })</code><span class="desc">Sorts by age. -1 is highest first, 1 is lowest first.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="db.users.find().limit(5)"><code class="cmd">db.users.find().limit(5)</code><span class="desc">Returns at most five documents.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="db.users.find({}, { name: 1, _id: 0 })"><code class="cmd">db.users.find({}, { name: 1, _id: 0 })</code><span class="desc">Returns only name and hides _id. This is a projection.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="db.users.distinct(&quot;city&quot;)"><code class="cmd">db.users.distinct(&quot;city&quot;)</code><span class="desc">Lists the unique values of one field.</span><span class="tap">Tap to copy</span></button>
+</div>
+</section>
+<section class="page" id="page-5" aria-labelledby="h-5">
+<p class="kicker">Page 5 of 5</p>
+<h2 id="h-5">Indexes and aggregation</h2>
+<div class="grid">
+<button class="card" type="button" data-cmd="db.users.createIndex({ email: 1 }, { unique: true })"><code class="cmd">db.users.createIndex({ email: 1 }, { unique: true })</code><span class="desc">Speeds up lookups by email and blocks duplicates.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="db.users.getIndexes()"><code class="cmd">db.users.getIndexes()</code><span class="desc">Lists the indexes on the collection.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="db.orders.aggregate([{ $group: { _id: &quot;$city&quot;, total: { $sum: &quot;$amount&quot; } } }])"><code class="cmd">db.orders.aggregate([{ $group: { _id: &quot;$city&quot;, total: { $sum: &quot;$amount&quot; } } }])</code><span class="desc">Groups documents by city and adds up the amounts.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="db.orders.aggregate([{ $match: { paid: true } }, { $limit: 10 }])"><code class="cmd">db.orders.aggregate([{ $match: { paid: true } }, { $limit: 10 }])</code><span class="desc">Pipeline stages run in order, each one gets the last output.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="db.users.find({ name: &quot;Ada&quot; }).explain(&quot;executionStats&quot;)"><code class="cmd">db.users.find({ name: &quot;Ada&quot; }).explain(&quot;executionStats&quot;)</code><span class="desc">Shows how the query ran and whether an index helped.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="db.users.drop()"><code class="cmd">db.users.drop()</code><span class="desc">Deletes the collection and its indexes.</span><span class="tap">Tap to copy</span></button>
+</div>
+</section>
+<section class="quiz" id="quiz" aria-labelledby="h-quiz">
+<h2 id="h-quiz">Quick Quiz</h2>
+<div class="quiz-box" id="quiz-body" aria-live="polite"><p class="quiz-lead">Turn on JavaScript to take the quiz.</p></div>
+</section>
+<section class="downloads" aria-labelledby="h-dl">
+<h2 id="h-dl">Download the pages</h2>
+<p class="quiz-lead">Each page as a PNG, 1080 x 1350.</p>
+<ul class="dl-list">
+<li><a href="page1.png" download>page1.png</a></li>
+<li><a href="page2.png" download>page2.png</a></li>
+<li><a href="page3.png" download>page3.png</a></li>
+<li><a href="page4.png" download>page4.png</a></li>
+<li><a href="page5.png" download>page5.png</a></li>
+</ul>
+</section>
+</main>
+<footer class="wrap">Cheat Sheet of the Day · Episode 23 · MongoDB · by VR Developments</footer>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="script.js"></script>
+</body>
+</html>
