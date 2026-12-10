@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Redis Cheat Sheet by VR Developments</title>
+<meta name="description" content="Redis cheat sheet: 30 essential commands and files on five pages, tap to copy, plus a 15-question quiz. By VR Developments.">
+<meta property="og:title" content="Redis Cheat Sheet by VR Developments">
+<meta property="og:description" content="30 essential Redis commands and files on five pages, plus a 15-question quiz.">
+<meta property="og:url" content="https://rishieditz.github.io/VR-CHEAT-SHEETS/redis/">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar"><div class="wrap">
+<div class="brand"><h1 class="site-title">Redis Cheat Sheet</h1><span class="by">by VR Developments</span></div>
+<button id="theme-toggle" class="btn ghost" type="button" aria-label="Switch between dark and light mode">Light mode</button>
+</div></header>
+<main class="wrap">
+<p class="intro">Five pages of the Redis commands and files you use most, then a 15-question quiz. Tap any line to copy it.</p>
+<section class="page" id="page-1" aria-labelledby="h-1">
+<p class="kicker">Page 1 of 5</p>
+<h2 id="h-1">Keys and basics</h2>
+<div class="grid">
+<button class="card" type="button" data-cmd="redis-cli"><code class="cmd">redis-cli</code><span class="desc">Opens the command line client on localhost, port 6379.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="PING"><code class="cmd">PING</code><span class="desc">Replies PONG when the server is alive.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="SET user:1:name &quot;Ada&quot;"><code class="cmd">SET user:1:name &quot;Ada&quot;</code><span class="desc">Stores a string value under the key user:1:name.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="GET user:1:name"><code class="cmd">GET user:1:name</code><span class="desc">Returns the value at the key, or nil if it is missing.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="EXISTS user:1:name"><code class="cmd">EXISTS user:1:name</code><span class="desc">Returns 1 if the key exists, 0 if it does not.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="DEL user:1:name"><code class="cmd">DEL user:1:name</code><span class="desc">Deletes one or more keys and returns how many were removed.</span><span class="tap">Tap to copy</span></button>
+</div>
+</section>
+<section class="page" id="page-2" aria-labelledby="h-2">
+<p class="kicker">Page 2 of 5</p>
+<h2 id="h-2">Strings and counters</h2>
+<div class="grid">
+<button class="card" type="button" data-cmd="SET session:9 &quot;abc&quot; EX 60"><code class="cmd">SET session:9 &quot;abc&quot; EX 60</code><span class="desc">Stores a value that expires after 60 seconds.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="INCR views"><code class="cmd">INCR views</code><span class="desc">Adds 1 to a number and returns it. The step is atomic.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="INCRBY views 10"><code class="cmd">INCRBY views 10</code><span class="desc">Adds 10 to the number stored at the key.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="MSET a 1 b 2"><code class="cmd">MSET a 1 b 2</code><span class="desc">Sets several keys in one call.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="MGET a b"><code class="cmd">MGET a b</code><span class="desc">Gets several keys in one call.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="TTL session:9"><code class="cmd">TTL session:9</code><span class="desc">Seconds left before expiry. -1 means no expiry, -2 means no key.</span><span class="tap">Tap to copy</span></button>
+</div>
+</section>
+<section class="page" id="page-3" aria-labelledby="h-3">
+<p class="kicker">Page 3 of 5</p>
+<h2 id="h-3">Lists and queues</h2>
+<div class="grid">
+<button class="card" type="button" data-cmd="LPUSH queue &quot;job1&quot;"><code class="cmd">LPUSH queue &quot;job1&quot;</code><span class="desc">Adds an item to the left, the head of the list.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="RPUSH queue &quot;job2&quot;"><code class="cmd">RPUSH queue &quot;job2&quot;</code><span class="desc">Adds an item to the right, the tail of the list.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="LPOP queue"><code class="cmd">LPOP queue</code><span class="desc">Removes and returns the leftmost item.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="LRANGE queue 0 -1"><code class="cmd">LRANGE queue 0 -1</code><span class="desc">Returns every item. 0 is the first, -1 is the last.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="LLEN queue"><code class="cmd">LLEN queue</code><span class="desc">Returns how many items the list holds.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="BRPOP queue 5"><code class="cmd">BRPOP queue 5</code><span class="desc">Waits up to 5 seconds for an item, then pops it from the right.</span><span class="tap">Tap to copy</span></button>
+</div>
+</section>
+<section class="page" id="page-4" aria-labelledby="h-4">
+<p class="kicker">Page 4 of 5</p>
+<h2 id="h-4">Hashes and sets</h2>
+<div class="grid">
+<button class="card" type="button" data-cmd="HSET user:2 name &quot;Lin&quot; age 29"><code class="cmd">HSET user:2 name &quot;Lin&quot; age 29</code><span class="desc">Stores several fields inside one hash.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="HGET user:2 name"><code class="cmd">HGET user:2 name</code><span class="desc">Returns one field from the hash.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="HGETALL user:2"><code class="cmd">HGETALL user:2</code><span class="desc">Returns every field and value in the hash.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="SADD tags redis cache"><code class="cmd">SADD tags redis cache</code><span class="desc">Adds members to a set. Duplicates are ignored.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="SMEMBERS tags"><code class="cmd">SMEMBERS tags</code><span class="desc">Lists every member of the set.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="SISMEMBER tags redis"><code class="cmd">SISMEMBER tags redis</code><span class="desc">Returns 1 if the member is in the set, 0 if not.</span><span class="tap">Tap to copy</span></button>
+</div>
+</section>
+<section class="page" id="page-5" aria-labelledby="h-5">
+<p class="kicker">Page 5 of 5</p>
+<h2 id="h-5">Sorted sets and admin</h2>
+<div class="grid">
+<button class="card" type="button" data-cmd="ZADD leaderboard 150 &quot;Ada&quot;"><code class="cmd">ZADD leaderboard 150 &quot;Ada&quot;</code><span class="desc">Adds a member with a score to a sorted set.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="ZRANGE leaderboard 0 2 REV WITHSCORES"><code class="cmd">ZRANGE leaderboard 0 2 REV WITHSCORES</code><span class="desc">Lists the top three, highest score first.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="ZINCRBY leaderboard 10 &quot;Ada&quot;"><code class="cmd">ZINCRBY leaderboard 10 &quot;Ada&quot;</code><span class="desc">Adds 10 to the member&#x27;s score.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="EXPIRE user:1:name 3600"><code class="cmd">EXPIRE user:1:name 3600</code><span class="desc">Makes the key expire after 3600 seconds.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="SCAN 0 MATCH user:* COUNT 100"><code class="cmd">SCAN 0 MATCH user:* COUNT 100</code><span class="desc">Walks the keys in small steps. Safer than KEYS on big data.</span><span class="tap">Tap to copy</span></button>
+<button class="card" type="button" data-cmd="FLUSHDB"><code class="cmd">FLUSHDB</code><span class="desc">Deletes every key in the current database. Careful!</span><span class="tap">Tap to copy</span></button>
+</div>
+</section>
+<section class="quiz" id="quiz" aria-labelledby="h-quiz">
+<h2 id="h-quiz">Quick Quiz</h2>
+<div class="quiz-box" id="quiz-body" aria-live="polite"><p class="quiz-lead">Turn on JavaScript to take the quiz.</p></div>
+</section>
+<section class="downloads" aria-labelledby="h-dl">
+<h2 id="h-dl">Download the pages</h2>
+<p class="quiz-lead">Each page as a PNG, 1080 x 1350.</p>
+<ul class="dl-list">
+<li><a href="page1.png" download>page1.png</a></li>
+<li><a href="page2.png" download>page2.png</a></li>
+<li><a href="page3.png" download>page3.png</a></li>
+<li><a href="page4.png" download>page4.png</a></li>
+<li><a href="page5.png" download>page5.png</a></li>
+</ul>
+</section>
+</main>
+<footer class="wrap">Cheat Sheet of the Day · Episode 24 · Redis · by VR Developments</footer>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="script.js"></script>
+</body>
+</html>
